@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(242, 229, 192);
+}
+
+.imagem {
+    border-radius: 20px;
+    width: 300px;
+}
+
+html {
+    font-family: arial;
+}
+
+p {
+    font-size: medium;
+}
